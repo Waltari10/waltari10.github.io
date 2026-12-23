@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["WUF7T35PEX.com.valde.BetterBreathing"],
+        "appID": "WUF7T35PEX.com.valde.BetterBreathing",
+        "components": [
+          { "/": "/friend", "comment": "A friend's invitation to Lotus Breath" },
+          { "/": "/friend/", "comment": "The same, with a trailing slash" }
+        ],
+        "paths": ["/friend", "/friend/"]
+      }
+    ]
+  }
+}
